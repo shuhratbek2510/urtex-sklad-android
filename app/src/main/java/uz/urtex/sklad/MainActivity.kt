@@ -59,6 +59,7 @@ class MainActivity : ComponentActivity() {
         setContentView(root)
 
         // Android 15: sayt soat/batareya qatori va pastki tugmalar ostiga tushmasin
+        WindowCompat.setDecorFitsSystemWindows(window, false)
         root.setBackgroundColor(0xFF043873.toInt())
         WindowCompat.getInsetsController(window, root).apply {
             isAppearanceLightStatusBars = false
